@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <h1>🔐 Simulation Authentification API (JWT)</h1>
+
+  <!-- FORMULAIRE DE LOGIN -->
+  <div class="box">
+    <h2>1️⃣ Login</h2>
+
+    <input type="email" id="email" placeholder="Email" />
+    <input type="password" id="password" placeholder="Mot de passe" />
+
+    <button onclick="login()">Se connecter</button>
+
+    <p id="loginResult"></p>
+  </div>
+
+  <!-- APPEL API PROTÉGÉ -->
+  <div class="box">
+    <h2>2️⃣ Appel API protégée</h2>
+
+    <button onclick="getTransactions()">Récupérer les transactions</button>
+
+    <pre id="apiResult"></pre>
+  </div>
+
+</body>
+</html>
